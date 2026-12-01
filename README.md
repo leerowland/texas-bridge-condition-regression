@@ -1,7 +1,5 @@
 # Texas Bridge Condition — Regression Analysis
 
-**MSc Data Science & AI coursework — 80%**
-
 ## Brief
 
 The Texas Department of Transportation wanted to know which factors most influence the condition of their bridges, and how well those factors can predict it, using ~34,000 bridge records covering age, usage, material, and design. The catch: the report had to be written for a domain-expert stakeholder (a corrosion/materials specialist) who cares about the reasoning behind the analysis, not the code itself.
